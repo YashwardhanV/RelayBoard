@@ -113,7 +113,7 @@ cd backend && mvn verify
 cd frontend && npm test && npm run build
 ```
 
-Backend coverage includes conflict classification, Mockito ordering, authenticated MockMvc/Testcontainers tests for stale updates, duplicate/lost-response retry, update/delete, delete propagation and unauthorized pull. Testcontainers tests skip only when Docker is unavailable. Frontend tests currently cover retry calculation; IndexedDB engine tests are a known gap.
+Backend coverage includes conflict classification, Mockito ordering, authenticated MockMvc/Testcontainers tests for stale updates, duplicate/lost-response retry, update/delete, delete propagation and unauthorized pull. Testcontainers tests require a running Docker daemon and fail without one. Frontend tests currently cover retry calculation; IndexedDB engine tests are a known gap.
 
 ## Benchmarks
 
