@@ -23,7 +23,7 @@ import static org.springframework.test.web.servlet.result.MockMvcResultMatchers.
 
 @SpringBootTest
 @AutoConfigureMockMvc
-@Testcontainers(disabledWithoutDocker = true)
+@Testcontainers
 class SyncIntegrationTest {
     static final UUID WORKSPACE = UUID.fromString("11111111-1111-1111-1111-111111111111");
     static final UUID PRIVATE = UUID.fromString("22222222-2222-2222-2222-222222222222");
